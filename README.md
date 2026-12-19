@@ -1,11 +1,10 @@
 # takeoff-mayano
 
-本作は『ウマ娘 プリティーダービー』の非公式二次創作ミニゲームです。
+**An unofficial fan-made minigame inspired by Umamusume.**
 
-Launch Mayano Top Gun with a slingshot and pop as many balloons as you can in a single shot.
+**This is a personal fan project.**
 
-This is an unofficial, non-commercial fan game based on *Umamusume: Pretty Derby*.
-It is not affiliated with or endorsed by Cygames, Inc.
+*English is not my first language so there may be some mistakes. Suggestions or corrections are always welcome. Thank you for your understanding!*
 
 ## Development
 
@@ -15,16 +14,18 @@ Open `project.godot` in Godot 4.7.x. Supply the original font and audio files lo
 - [Tests (Japanese)](tests/README.md)
 
 ## License
+The files in this repository are licensed under different terms depending on the directory.
 
-Unless otherwise noted below, the files in this repository are released under the [MIT License](LICENSE).
+### Most of the files
+Released under the MIT License.
 
-### Fan art
+### `umamusume/` directory
+Files in `umamusume/` are **NOT covered by the MIT License**.
 
-The MIT License does **not** cover files in `umamusume/`. See the [fan asset license](UMAMUSUME_ASSETS_LICENSE.md) for details and links to the official fan content guidelines.
+See [UMAMUSUME_ASSETS_LICENSE.md](UMAMUSUME_ASSETS_LICENSE.md) for their terms.
 
 ### Third-party assets
-
-The font and audio are subject to their respective licenses.
+Third-party font and audio files are not included in this repository.
 
 - [Yusei Magic font license](scenes/title/license_viewer/font.txt)
 - [Audio sources](third_party/audio_reference.md) and [in-game audio credits](scenes/title/license_viewer/audio.txt)
