@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://1f7cey5sj4bc"]
+
+[ext_resource type="Script" uid="uid://dmm0t0iguspox" path="res://games/hud/result.gd" id="1_i74w5"]
+[ext_resource type="Theme" uid="uid://bki0xqmrp4yyp" path="res://games/main_theme.tres" id="1_oio4p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rjevm"]
+bg_color = Color(1, 1, 1, 0.7058824)
+
+[node name="Result" type="PanelContainer" unique_id=1029630345]
+offset_right = 269.0
+offset_bottom = 152.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rjevm")
+script = ExtResource("1_i74w5")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=604215203]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1522118119]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ResultTitle" type="Label" parent="MarginContainer/VBoxContainer" unique_id=2115850150]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("1_oio4p")
+theme_override_font_sizes/font_size = 72
+text = "結果"
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="MarginContainer/VBoxContainer" unique_id=357686411]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("1_oio4p")
+theme_override_font_sizes/font_size = 48
+text = "得点：000点"
+
+[node name="Retry" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1563218382]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("1_oio4p")
+text = "もう一度"
+flat = true
+
+[node name="Back" type="Button" parent="MarginContainer/VBoxContainer" unique_id=63046098]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("1_oio4p")
+text = "タイトルへ"
+flat = true

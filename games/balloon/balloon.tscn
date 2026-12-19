@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bt5leji85eam1"]
+
+[ext_resource type="Script" uid="uid://dtb37bfmndqse" path="res://games/balloon/balloon.gd" id="1_balloon"]
+[ext_resource type="PackedScene" uid="uid://bmc8vqpwr2k5d" path="res://games/balloon/balloon_pop.tscn" id="2_ajtsu"]
+[ext_resource type="Texture2D" uid="uid://bbprda08ofmfo" path="res://games/balloon/balloon_body.png" id="2_bjw4k"]
+[ext_resource type="Texture2D" uid="uid://i8sf7x4wodfj" path="res://games/balloon/balloon_rope.png" id="3_u045a"]
+[ext_resource type="Theme" uid="uid://bki0xqmrp4yyp" path="res://games/main_theme.tres" id="4_27xgf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_balloon"]
+radius = 32.0
+
+[node name="Balloon" type="Area2D" unique_id=472012225]
+collision_layer = 0
+input_pickable = false
+monitorable = false
+script = ExtResource("1_balloon")
+_pop_balloon_prefab = ExtResource("2_ajtsu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=565524768]
+texture = ExtResource("2_bjw4k")
+offset = Vector2(0, 32)
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1758868959]
+texture = ExtResource("3_u045a")
+offset = Vector2(0, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1102534393]
+shape = SubResource("CircleShape2D_balloon")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=538858314]
+offset_left = -28.0
+offset_top = -28.0
+offset_right = 28.0
+offset_bottom = 28.0
+theme = ExtResource("4_27xgf")
+theme_override_colors/font_color = Color(0.08, 0.08, 0.08, 1)
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1

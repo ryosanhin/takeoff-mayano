@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://b1vbc2abneoul"]
+
+[ext_resource type="PackedScene" uid="uid://e66obf5usspj" path="res://games/background/background.tscn" id="1_mxfkm"]
+[ext_resource type="Script" uid="uid://javo5ydutlhc" path="res://scenes/title/title_scene.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://co877exslbd33" path="res://games/balloon_spawner/balloon_spawner.tscn" id="2_b670g"]
+[ext_resource type="PackedScene" uid="uid://dbmftvfh0yqku" path="res://scenes/title/license_viewer/copyright_viewer.tscn" id="2_bf8ko"]
+[ext_resource type="Theme" uid="uid://bki0xqmrp4yyp" path="res://games/main_theme.tres" id="4_b670g"]
+[ext_resource type="Texture2D" uid="uid://qanpa0kdlr8n" path="res://umamusume/takeoff_mayano_title.png" id="5_bf8ko"]
+
+[node name="TitleScene" type="Node" unique_id=862250263]
+script = ExtResource("1_script")
+copyright_viewer = ExtResource("2_bf8ko")
+
+[node name="Background" parent="." unique_id=854576899 instance=ExtResource("1_mxfkm")]
+
+[node name="BalloonSpawner0" parent="." unique_id=817325550 instance=ExtResource("2_b670g")]
+position = Vector2(0, 240)
+_size_multiplier = 1.8
+_balloon_color = Color(1, 0.19999999, 0.19999999, 1)
+
+[node name="BalloonSpawner1" parent="." unique_id=1886566340 instance=ExtResource("2_b670g")]
+position = Vector2(0, 540)
+_size_multiplier = 1.8
+_balloon_color = Color(1, 0.19999999, 0.19999999, 1)
+
+[node name="TitleImage" type="TextureRect" parent="." unique_id=648199980]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -360.0
+offset_top = 120.0
+offset_right = 360.0
+offset_bottom = 480.0
+grow_horizontal = 2
+texture = ExtResource("5_bf8ko")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1280556510]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -265.5
+offset_top = -482.0
+offset_right = 265.5
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Explanation" type="Label" parent="VBoxContainer" unique_id=267292880]
+layout_mode = 2
+theme = ExtResource("4_b670g")
+text = "マウスを左右に動かして位置を決めよう
+下に引っ張って離すと発射！"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=1200338511]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("4_b670g")
+theme_override_font_sizes/font_size = 64
+text = "スタート"
+flat = true
+
+[node name="CopyrightButton" type="Button" parent="VBoxContainer" unique_id=119897934]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("4_b670g")
+theme_override_font_sizes/font_size = 64
+text = "権利表記"
+flat = true

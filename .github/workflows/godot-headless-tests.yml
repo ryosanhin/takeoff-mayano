@@ -1,0 +1,40 @@
+name: Godot Headless Tests
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  godot-headless-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Godot Action
+        uses: chickensoft-games/setup-godot@v2.4.3
+        with:
+          version: "4.7.1"
+          use-dotnet: false
+
+      - name: Show Godot version
+        run: godot --version
+
+      - name: Import project
+        run: godot --headless --path . --import
+
+      - name: Run ballon test
+        run: godot --headless --path . --script tests/balloon/balloon_test.gd
+
+      - name: Run ballon spawner test
+        run: godot --headless --path . --script tests/balloon_spawner/balloon_spawner_test.gd
+
+      - name: Run game base test
+        run: godot --headless --path . --script tests/game_base/game_base_test.gd
+
+      - name: Run result test
+        run: godot --headless --path . --script tests/hud/result_test.gd

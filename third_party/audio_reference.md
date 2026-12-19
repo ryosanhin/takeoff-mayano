@@ -1,0 +1,4 @@
+- `wadaiko_don.wav`：[効果音ラボ](https://soundeffect-lab.info/)（演出・アニメ>演出>和太鼓でドン）
+- `flinging_up_and_away_1.wav`：[効果音辞典](https://sounddictionary.info/)（アニメ・演出>アニメ>ピューンと放り投げる）
+- `ukiukilalala.ogg`：[甘茶の音楽工房](https://amachamusic.chagasi.com/)（コミカル>ウキウキららら）
+- `party_popper3.wav`：[無料効果音で遊ぼう！](https://taira-komori.net/)（無料効果音>イベント・お祭り・宴会>クラッカー３）

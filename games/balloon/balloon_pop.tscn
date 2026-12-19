@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bmc8vqpwr2k5d"]
+
+[ext_resource type="Script" uid="uid://ni8n5g4tkc43" path="res://games/balloon/balloon_pop.gd" id="1_pop"]
+[ext_resource type="Texture2D" uid="uid://dbydpdadvm7v4" path="res://games/balloon/balloon_pop.png" id="2_texture"]
+
+[node name="BalloonPop" type="Sprite2D"]
+texture = ExtResource("2_texture")
+script = ExtResource("1_pop")
