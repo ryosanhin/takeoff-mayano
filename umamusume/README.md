@@ -1,4 +1,4 @@
-# UMAMUSUME ASSETS LICENSE
+# Usage of Fan-Made Umamusume Assets
 
 This document applies only to files contained in the `umamusume/` directory.  
 

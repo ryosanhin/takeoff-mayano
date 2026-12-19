@@ -22,7 +22,7 @@ Released under the MIT License.
 ### `umamusume/` directory
 Files in `umamusume/` are **NOT covered by the MIT License**.
 
-See [UMAMUSUME_ASSETS_LICENSE.md](UMAMUSUME_ASSETS_LICENSE.md) for their terms.
+See [umamusume/README.md](umamusume/README.md) for their terms.
 
 ### Third-party assets
 Third-party font and audio files are not included in this repository.
