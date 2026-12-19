@@ -4,12 +4,10 @@
 [ext_resource type="Script" uid="uid://ci8ae15dgn4hb" path="res://scenes/game_root.gd" id="1_script"]
 [ext_resource type="PackedScene" uid="uid://b1vbc2abneoul" path="res://scenes/title/title_scene.tscn" id="2_ni5ms"]
 [ext_resource type="PackedScene" uid="uid://b3rh0k1mu087s" path="res://utils/audio_management/audio_controller.tscn" id="3_jb3nc"]
-
 [ext_resource type="Script" uid="uid://cmnqgqt8c52o8" path="res://utils/audio_management/audio_cue.gd" id="4_cue"]
 
 [sub_resource type="Resource" id="AudioCue_background_music"]
 script = ExtResource("4_cue")
-audio_type = 0
 audio_reference = "res://third_party/ukiukilalala.ogg"
 
 [sub_resource type="Resource" id="AudioCue_shot_launched"]
