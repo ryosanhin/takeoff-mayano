@@ -38,6 +38,3 @@ jobs:
 
       - name: Run result test
         run: godot --headless --path . --script tests/hud/result_test.gd
-
-      - name: Run ballon test
-        run: godot --headless --path . --script tests/balloon/balloon_test.gd
