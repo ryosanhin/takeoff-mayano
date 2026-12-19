@@ -1,0 +1,15 @@
+[gd_resource type="Theme" format=3 uid="uid://bki0xqmrp4yyp"]
+
+[ext_resource type="FontFile" uid="uid://uy7wicfrmvf1" path="res://third_party/YuseiMagic-Regular.ttf" id="1_tvj6t"]
+
+[resource]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_focus_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+Button/colors/font_hover_color = Color(0.27265528, 0.2726553, 0.2726553, 1)
+Button/colors/font_pressed_color = Color(0, 0, 0, 1)
+Button/font_sizes/font_size = 32
+Button/fonts/font = ExtResource("1_tvj6t")
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(1, 1, 1, 1)
+Label/font_sizes/font_size = 32
+Label/fonts/font = ExtResource("1_tvj6t")

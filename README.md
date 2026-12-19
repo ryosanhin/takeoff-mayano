@@ -1,19 +1,24 @@
-# godot-dev-template
+# takeoff-mayano
 
-My template for godot projects.
+**An unofficial fan-made minigame inspired by Umamusume.**
 
-## 使い方
+**This project is a personal fan-created contents.**
 
-- [ ] `LICENSE` を削除または使用したいものに置き換える。
-- [ ] `project.godot` の`config/name` をプロジェクト名に変更する。
-- [ ] `AGENTS.md` の`<>`で囲まれた部分をプロジェクト毎にいい感じに書き換える。
-- [ ] テストを追加したら、`docs/examples/` 以下の見本の`.yml` ファイルを`.github/workflows/` に置く。
-- [ ] 見本の`some test` を実際のテスト名に書き換え、`tests/some_test.gd` を実際のテストパスに書き換える。
+*English is not my first language so there may be some mistakes. Suggestions or corrections are always welcome. Thank you for your understanding!*
 
-## ライセンス
+## License
+The files in this repository are licensed under different terms depending on the directory.
 
-本テンプレートは[MIT No Attribution License（MIT-0）](LICENSE)の下で公開されています。
+### Most of files
+Released under the MIT License.
 
-このテンプレートから作成したリポジトリには、任意のライセンスを適用できます。
+### `umamusume/` directory
+All files under the `umamusume/` directory are **NOT covered by the MIT License**.
 
-プロジェクトの開発・公開を開始する前に、テンプレートから引き継がれた`LICENSE` ファイルを削除または置換し、必要に応じて独自のライセンスを設定してください。
+Those files are distributed separately under the terms described in `UMAMUSUME_ASSETS_LICENSE.md`.
+
+Please see `UMAMUSUME_ASSETS_LICENSE.md` for details.
+
+### Third-party assets
+
+- Stage input guide icons under the `third_party/freegameui.net/` directory are from [Free Game UI Assets](https://freegameui.net/), released under [CC0 1.0 Universal](https://freegameui.net/license/).

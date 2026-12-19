@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cvu2ltbqf447o"]
+
+[ext_resource type="Script" uid="uid://bts37wk7gcprk" path="res://games/scripts/game_base.gd" id="1_game"]
+[ext_resource type="PackedScene" uid="uid://e66obf5usspj" path="res://games/background/background.tscn" id="2_7qi00"]
+[ext_resource type="PackedScene" uid="uid://yq2fho1s27hl" path="res://games/slingshot/slingshot.tscn" id="2_slingshot"]
+[ext_resource type="PackedScene" uid="uid://co877exslbd33" path="res://games/balloon_spawner/balloon_spawner.tscn" id="3_spawner"]
+[ext_resource type="Script" uid="uid://dl03h0i0au5vj" path="res://games/scripts/game_ui.gd" id="4_ui"]
+[ext_resource type="PackedScene" uid="uid://dtyaiculb21ho" path="res://games/hud/text_cut_in.tscn" id="5_cut_in"]
+[ext_resource type="Theme" uid="uid://bki0xqmrp4yyp" path="res://games/main_theme.tres" id="6_cqcam"]
+[ext_resource type="PackedScene" uid="uid://1f7cey5sj4bc" path="res://games/hud/result.tscn" id="7_result"]
+
+[node name="GameBase" type="Node" unique_id=1985987632]
+script = ExtResource("1_game")
+
+[node name="Background" parent="." unique_id=854576899 instance=ExtResource("2_7qi00")]
+
+[node name="BalloonSpawners" type="Node" parent="." unique_id=1276179992]
+
+[node name="BalloonSpawner1" parent="BalloonSpawners" unique_id=817325550 instance=ExtResource("3_spawner")]
+position = Vector2(0, 60)
+_score = 10
+_size_multiplier = 0.75
+_balloon_color = Color(0.6, 0.19999999, 1, 1)
+
+[node name="BalloonSpawner2" parent="BalloonSpawners" unique_id=1983693441 instance=ExtResource("3_spawner")]
+position = Vector2(0, 180)
+_score = 6
+_balloon_color = Color(0.19999999, 0.6, 1, 1)
+
+[node name="BalloonSpawner3" parent="BalloonSpawners" unique_id=578660316 instance=ExtResource("3_spawner")]
+position = Vector2(0, 300)
+_score = 2
+_size_multiplier = 1.35
+_balloon_color = Color(0.19999999, 1, 0.6, 1)
+
+[node name="BalloonSpawner4" parent="BalloonSpawners" unique_id=439836605 instance=ExtResource("3_spawner")]
+position = Vector2(0, 420)
+_size_multiplier = 1.8
+_balloon_color = Color(1, 0.19999999, 0.19999999, 1)
+
+[node name="Slingshot" parent="." unique_id=625609066 instance=ExtResource("2_slingshot")]
+position = Vector2(360, 780)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1585512291]
+script = ExtResource("4_ui")
+
+[node name="Score" type="Label" parent="UI" unique_id=1536735028]
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 440.0
+offset_bottom = 62.0
+theme = ExtResource("6_cqcam")
+
+[node name="ResultCenter" type="CenterContainer" parent="UI" unique_id=1415700224]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Result" parent="UI/ResultCenter" unique_id=1845375270 instance=ExtResource("7_result")]
+visible = false
+layout_mode = 2
+
+[node name="TextCutIn" parent="UI" unique_id=1399928223 instance=ExtResource("5_cut_in")]
+visible = false

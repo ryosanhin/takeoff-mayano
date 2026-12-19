@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://co877exslbd33"]
+
+[ext_resource type="Script" uid="uid://dre4jp7o88jqy" path="res://games/balloon_spawner/balloon_spawner.gd" id="1_bmoob"]
+[ext_resource type="PackedScene" uid="uid://bt5leji85eam1" path="res://games/balloon/balloon.tscn" id="2_yepbx"]
+
+[node name="BalloonSpawner" type="Node2D" unique_id=817325550]
+script = ExtResource("1_bmoob")
+ballon_prefab = ExtResource("2_yepbx")
+
+[node name="SpawnRegion" type="ReferenceRect" parent="." unique_id=2038963623]
+offset_right = 720.0
+offset_bottom = 120.0
+mouse_filter = 2
+border_width = 2.0

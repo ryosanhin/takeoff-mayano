@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bo4kk6sn3mvr"]
+
+[ext_resource type="Script" uid="uid://dj5gvrtqa1rfx" path="res://games/character/character.gd" id="1_e861n"]
+[ext_resource type="Texture2D" uid="uid://c6khj3hs4daei" path="res://umamusume/mayano_top_gun_slingshot_pulling.png" id="2_e861n"]
+[ext_resource type="Texture2D" uid="uid://lu3cyvqu3ykj" path="res://umamusume/mayano_top_gun_slingshot_shooting.png" id="3_atovr"]
+[ext_resource type="Texture2D" uid="uid://u87o2vp8iwii" path="res://umamusume/mayano_top_gun_slingshot_falling.png" id="4_hj5r0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rjdy3"]
+radius = 32.0
+height = 108.0
+
+[node name="Character" type="CharacterBody2D" unique_id=2135898533]
+collision_layer = 0
+collision_mask = 0
+motion_mode = 1
+script = ExtResource("1_e861n")
+pulling_texture = ExtResource("2_e861n")
+ascending_texture = ExtResource("3_atovr")
+descending_texture = ExtResource("4_hj5r0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1146651037]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_e861n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1628677629]
+position = Vector2(0, 8)
+shape = SubResource("CapsuleShape2D_rjdy3")
