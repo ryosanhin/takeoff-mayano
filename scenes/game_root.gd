@@ -64,7 +64,7 @@ func _on_main_scene_added(scene_reference: String) -> void:
 		scene.set_transition_active(true)
 
 
-## 明転完了後に本試験のカットインを進める。[br]
+## 明転完了後にゲーム開始のカットインを進める。[br]
 ## [param scene_reference]: 表示を完了したシーンのパス。
 func _on_scene_change_completed(scene_reference: String) -> void:
 	if scene_reference == GAME_BASE_PATH:

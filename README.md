@@ -1,24 +1,30 @@
 # takeoff-mayano
 
-**An unofficial fan-made minigame inspired by Umamusume.**
+本作は『ウマ娘 プリティーダービー』の非公式二次創作ミニゲームです。
 
-**This project is a personal fan-created contents.**
+Launch Mayano Top Gun with a slingshot and pop as many balloons as you can in a single shot.
 
-*English is not my first language so there may be some mistakes. Suggestions or corrections are always welcome. Thank you for your understanding!*
+This is an unofficial, non-commercial fan game based on *Umamusume: Pretty Derby*.
+It is not affiliated with or endorsed by Cygames, Inc.
+
+## Development
+
+Open `project.godot` in Godot 4.7.x. Supply the original font and audio files locally in `third_party/` before importing the project. The corresponding `.import` files list the expected paths.
+
+- [Game design (Japanese)](docs/game-design.md)
+- [Tests (Japanese)](tests/README.md)
 
 ## License
-The files in this repository are licensed under different terms depending on the directory.
 
-### Most of files
-Released under the MIT License.
+Unless otherwise noted below, the files in this repository are released under the [MIT License](LICENSE).
 
-### `umamusume/` directory
-All files under the `umamusume/` directory are **NOT covered by the MIT License**.
+### Fan art
 
-Those files are distributed separately under the terms described in `UMAMUSUME_ASSETS_LICENSE.md`.
-
-Please see `UMAMUSUME_ASSETS_LICENSE.md` for details.
+The MIT License does **not** cover files in `umamusume/`. See the [fan asset license](UMAMUSUME_ASSETS_LICENSE.md) for details and links to the official fan content guidelines.
 
 ### Third-party assets
 
-- Stage input guide icons under the `third_party/freegameui.net/` directory are from [Free Game UI Assets](https://freegameui.net/), released under [CC0 1.0 Universal](https://freegameui.net/license/).
+The font and audio are subject to their respective licenses.
+
+- [Yusei Magic font license](scenes/title/license_viewer/font.txt)
+- [Audio sources](third_party/audio_reference.md) and [in-game audio credits](scenes/title/license_viewer/audio.txt)
